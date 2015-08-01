@@ -7,7 +7,7 @@ Run those with `sudo` to install H264 support:
     make
     sudo make install
 
-Then this to install ffmpeg, with sudo as well
+Then this to install ffmpeg, with `sudo` as well
 
     cd /usr/src
     git clone git://source.ffmpeg.org/ffmpeg.git
