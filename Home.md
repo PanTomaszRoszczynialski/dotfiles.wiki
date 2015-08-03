@@ -11,3 +11,7 @@
 
         git submodule init
         git submodule update
+
+- to add new module
+  
+        git submodule add git@git vim/bundle/module_name
